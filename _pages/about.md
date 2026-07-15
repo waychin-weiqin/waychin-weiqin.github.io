@@ -37,35 +37,36 @@ redirect_from:
 <!-- Research Interests -->
 <section class="section fade-in" id="research">
   <h2 class="section__title">Research Interests</h2>
+  <p class="section__intro">My research centres on <strong>autonomous inspection systems</strong>, spanning perception and understanding, robotics, and trustworthy and uncertainty-aware AI.</p>
   <div class="research-grid">
     <div class="research-card">
-      <div class="research-card__icon"><i class="fas fa-brain"></i></div>
-      <h3 class="research-card__title">Robust Representation Learning</h3>
-      <ul class="research-card__topics">
-        <li>Large-scale self-supervised learning</li>
-        <li>Foundation models for vision</li>
-        <li>Shortcut avoidance &amp; OOD robustness</li>
-        <li>Test-time adaptation</li>
-      </ul>
-    </div>
-    <div class="research-card">
-      <div class="research-card__icon"><i class="fas fa-cube"></i></div>
-      <h3 class="research-card__title">Geometric Computer Vision</h3>
+      <div class="research-card__icon"><i class="fas fa-eye"></i></div>
+      <h3 class="research-card__title">Perception &amp; Understanding</h3>
       <ul class="research-card__topics">
         <li>3D scene understanding</li>
         <li>Neural rendering (NeRF &amp; 3DGS)</li>
         <li>Depth estimation &amp; stereo matching</li>
-        <li>AR / VR</li>
+        <li>Foundation models for vision</li>
       </ul>
     </div>
     <div class="research-card">
-      <div class="research-card__icon"><i class="fas fa-industry"></i></div>
-      <h3 class="research-card__title">AI for Engineering</h3>
+      <div class="research-card__icon"><i class="fas fa-robot"></i></div>
+      <h3 class="research-card__title">Robotics</h3>
       <ul class="research-card__topics">
-        <li>Anomaly detection &amp; quality inspection</li>
-        <li>Digital twin modelling</li>
-        <li>Robotics</li>
+        <li>Autonomous inspection &amp; automation</li>
         <li>Mapping &amp; localisation</li>
+        <li>Digital twin modelling</li>
+        <li>AR / VR for engineering</li>
+      </ul>
+    </div>
+    <div class="research-card">
+      <div class="research-card__icon"><i class="fas fa-shield-alt"></i></div>
+      <h3 class="research-card__title">Trustworthy &amp; Uncertainty</h3>
+      <ul class="research-card__topics">
+        <li>Uncertainty quantification</li>
+        <li>Shortcut avoidance &amp; OOD robustness</li>
+        <li>Test-time adaptation</li>
+        <li>Reliable AI for safety-critical systems</li>
       </ul>
     </div>
   </div>
@@ -200,15 +201,15 @@ redirect_from:
   <h2 class="section__title">Teaching</h2>
   <div class="teaching-grid">
     <div class="teaching-card">
-      <span class="teaching-card__code">MANU2167</span>
-      <span class="teaching-card__name">Design for Assembly and Automation</span>
-    </div>
-    <div class="teaching-card">
       <span class="teaching-card__code">MANU2548</span>
       <span class="teaching-card__name">Automated System Design</span>
     </div>
+    <div class="teaching-card">
+      <span class="teaching-card__code">MANU2869</span>
+      <span class="teaching-card__name">Advanced Robotics</span>
+    </div>
   </div>
-  <p class="teaching-prev"><strong>Previously:</strong> Computational Machine Learning (2022), Deep Learning (2022), Digital Fundamentals (2021)</p>
+  <p class="teaching-prev"><strong>Previously:</strong> Design for Assembly and Automation (MANU2167), Computational Machine Learning (2022), Deep Learning (2022), Digital Fundamentals (2021)</p>
 </section>
 
 <hr class="divider">
@@ -219,9 +220,9 @@ redirect_from:
   <div class="cta-box">
     <div class="cta-box__title">I am actively recruiting PhD and Master by Research students</div>
     <ul>
-      <li>Geometric computer vision</li>
-      <li>Robust representation learning for vision</li>
-      <li>AI for engineering</li>
+      <li>Perception &amp; understanding for autonomous inspection</li>
+      <li>Robotics</li>
+      <li>Trustworthy &amp; uncertainty-aware AI</li>
     </ul>
     <p class="cta-box__text">If you are interested in working with me, please get in touch with your CV and a brief research statement.</p>
   </div>
